@@ -88,7 +88,7 @@ On Windows/Mac, nod automatically enables dev mode:
 ## Testing
 
 ```bash
-# Run all 110 unit tests (no models or hardware needed)
+# Run all 116 unit tests (no models or hardware needed)
 pytest tests/
 
 # Run with coverage
@@ -132,7 +132,7 @@ Tests mock all hardware and AI model dependencies, so the full suite runs on any
 
 ## How This Project Was Built
 
-This entire codebase — 47 files, ~3,500 lines, 110 tests — was implemented in **under 25 minutes** by Claude Code using an agent team of 8 parallel AI workers. See [Build Orchestration](docs/build-orchestration.md) for the full story, including a cost comparison: ~$5 in AI compute vs. $2,000-6,000 in developer labor for equivalent work.
+This entire codebase — 47 files, ~3,500 lines, 116 tests — was implemented in **under 25 minutes** by Claude Code using an agent team of 8 parallel AI workers. See [Build Orchestration](docs/build-orchestration.md) for the full story, including a cost comparison: ~$5 in AI compute vs. $2,000-6,000 in developer labor for equivalent work.
 
 ## License
 
