@@ -1,0 +1,15 @@
+llama-cpp-python>=0.2.0
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+pywhispercpp>=0.1.0
+piper-tts>=1.2.0
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+langchain-text-splitters>=0.0.1
+sounddevice>=0.4.6
+soundfile>=0.12.0
+pyudev>=0.24.0;sys_platform=="linux"
+watchdog>=3.0.0
+gpiozero>=2.0;sys_platform=="linux"
+keyboard>=0.13.5
+numpy>=1.24.0

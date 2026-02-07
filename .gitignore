@@ -1,0 +1,46 @@
+# Models (large binary files)
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ChromaDB persistent data
+data/chroma/
+
+# USB watch directory contents
+data/usb_watch/*
+!data/usb_watch/.gitkeep
+
+# Byte-compiled
+*.pyo
+*.pyd
+
+# Environment
+.env
+
+# Claude Code local config
+.claude/

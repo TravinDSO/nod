@@ -1,0 +1,16 @@
+[Unit]
+Description=Nod Voice Assistant
+After=multi-user.target sound.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/nod
+ExecStart=/home/pi/nod/venv/bin/python -m nod.main
+Restart=on-failure
+RestartSec=5
+MemoryMax=7G
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
